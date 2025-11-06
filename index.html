@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asesmen Formatif PLSV</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .form-container {
+            max-width: 800px;
+            margin: auto;
+        }
+        .soal-item {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .uraian {
+            margin-top: 10px;
+        }
+        .uraian textarea {
+            width: 100%;
+            height: 80px;
+        }
+        .submit-btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .submit-btn:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Asesmen Formatif PLSV</h1>
+    <p>Uji pemahaman Anda mengenai Persamaan Linear Satu Variabel (PLSV).</p>
+
+    <form id="assesmenForm" action="https://script.google.com/macros/s/AKfycbwZ97RIcy3Af7YGwUk3Vy75UVh_yQ7TLz_KWCjO9jYABZcIFfM8BQK4ibmYyQLbtlpB/exec" method="POST" target="_blank" onsubmit="return kirimNilai(event)">
+        <h2>Data Peserta</h2>
+        <label for="nisn">NISN:</label><br>
+        <input type="text" id="nisn" name="nisn" required><br><br>
+
+        <label for="nama">Nama:</label><br>
+        <input type="text" id="nama" name="nama" required><br><br>
+
+        <label for="kelas">Kelas:</label><br>
+        <input type="text" id="kelas" name="kelas" required><br><br>
+
+        <h2>Soal Pilihan Ganda (20 soal)</h2>
+        <!-- Soal 1 -->
+        <div class="soal-item">
+            <p><strong>1.</strong> Bentuk umum Persamaan Linear Satu Variabel adalah ...</p>
+            <input type="radio" name="pg1" value="A" required> A. ax + b = 0<br>
+            <input type="radio" name="pg1" value="B"> B. ax + by = c<br>
+            <input type="radio" name="pg1" value="C"> C. ax² + bx + c = 0<br>
+            <input type="radio" name="pg1" value="D"> D. a + b = c<br>
+        </div>
+        <!-- Soal 2 -->
+        <div class="soal-item">
+            <p><strong>2.</strong> Nilai x dari persamaan 2x + 5 = 15 adalah ...</p>
+            <input type="radio" name="pg2" value="A" required> A. 5<br>
+            <input type="radio" name="pg2" value="B"> B. 10<br>
+            <input type="radio" name="pg2" value="C"> C. 7.5<br>
+            <input type="radio" name="pg2" value="D"> D. 6<br>
+        </div>
+        <!-- Soal 3 -->
+        <div class="soal-item">
+            <p><strong>3.</strong> Persamaan x - 7 = 3 memiliki penyelesaian ...</p>
+            <input type="radio" name="pg3" value="A" required> A. x = 4<br>
+            <input type="radio" name="pg3" value="B"> B. x = 10<br>
+            <input type="radio" name="pg3" value="C"> C. x = -4<br>
+            <input type="radio" name="pg3" value="D"> D. x = -10<br>
+        </div>
+        <!-- Soal 4 -->
+        <div class="soal-item">
+            <p><strong>4.</strong> Jika 3y + 6 = 12, maka nilai y adalah ...</p>
+            <input type="radio" name="pg4" value="A" required> A. 2<br>
+            <input type="radio" name="pg4" value="B"> B. 3<br>
+            <input type="radio" name="pg4" value="C"> C. 4<br>
+            <input type="radio" name="pg4" value="D"> D. 6<br>
+        </div>
+        <!-- Soal 5 -->
+        <div class="soal-item">
+            <p><strong>5.</strong> Penyelesaian dari 4x - 8 = 12 adalah ...</p>
+            <input type="radio" name="pg5" value="A" required> A. x = 5<br>
+            <input type="radio" name="pg5" value="B"> B. x = 4<br>
+            <input type="radio" name="pg5" value="C"> C. x = 3<br>
+            <input type="radio" name="pg5" value="D"> D. x = 2<br>
+        </div>
+        <!-- Soal 6 -->
+        <div class="soal-item">
+            <p><strong>6.</strong> Diketahui 5x + 3 = 2x + 12. Nilai x adalah ...</p>
+            <input type="radio" name="pg6" value="A" required> A. 3<br>
+            <input type="radio" name="pg6" value="B"> B. 4<br>
+            <input type="radio" name="pg6" value="C"> C. 5<br>
+            <input type="radio" name="pg6" value="D"> D. 6<br>
+        </div>
+        <!-- Soal 7 -->
+        <div class="soal-item">
+            <p><strong>7.</strong> Jika 2(x + 3) = 16, maka nilai x adalah ...</p>
+            <input type="radio" name="pg7" value="A" required> A. 5<br>
+            <input type="radio" name="pg7" value="B"> B. 6<br>
+            <input type="radio" name="pg7" value="C"> C. 7<br>
+            <input type="radio" name="pg7" value="D"> D. 8<br>
+        </div>
+        <!-- Soal 8 -->
+        <div class="soal-item">
+            <p><strong>8.</strong> Persamaan 7x - 4 = 3x + 12 memiliki penyelesaian ...</p>
+            <input type="radio" name="pg8" value="A" required> A. x = 4<br>
+            <input type="radio" name="pg8" value="B"> B. x = 5<br>
+            <input type="radio" name="pg8" value="C"> C. x = 6<br>
+            <input type="radio" name="pg8" value="D"> D. x = 7<br>
+        </div>
+        <!-- Soal 9 -->
+        <div class="soal-item">
+            <p><strong>9.</strong> Umur Andi sekarang adalah x tahun. Jika 5 tahun lagi umurnya menjadi 18 tahun, maka persamaan yang benar adalah ...</p>
+            <input type="radio" name="pg9" value="A" required> A. x - 5 = 18<br>
+            <input type="radio" name="pg9" value="B"> B. x + 5 = 18<br>
+            <input type="radio" name="pg9" value="C"> C. 5x = 18<br>
+            <input type="radio" name="pg9" value="D"> D. x/5 = 18<br>
+        </div>
+        <!-- Soal 10 -->
+        <div class="soal-item">
+            <p><strong>10.</strong> Sebuah persegi panjang memiliki panjang (x + 3) cm dan lebar 5 cm. Jika kelilingnya 26 cm, maka nilai x adalah ...</p>
+            <input type="radio" name="pg10" value="A" required> A. 5<br>
+            <input type="radio" name="pg10" value="B"> B. 4<br>
+            <input type="radio" name="pg10" value="C"> C. 3<br>
+            <input type="radio" name="pg10" value="D"> D. 2<br>
+        </div>
+        <!-- Soal 11 -->
+        <div class="soal-item">
+            <p><strong>11.</strong> Jika 3x - 7 = 2x + 1, maka nilai x adalah ...</p>
+            <input type="radio" name="pg11" value="A" required> A. 6<br>
+            <input type="radio" name="pg11" value="B"> B. 7<br>
+            <input type="radio" name="pg11" value="C"> C. 8<br>
+            <input type="radio" name="pg11" value="D"> D. 9<br>
+        </div>
+        <!-- Soal 12 -->
+        <div class="soal-item">
+            <p><strong>12.</strong> Nilai x yang memenuhi persamaan 6x - 10 = 4x + 6 adalah ...</p>
+            <input type="radio" name="pg12" value="A" required> A. 6<br>
+            <input type="radio" name="pg12" value="B"> B. 7<br>
+            <input type="radio" name="pg12" value="C"> C. 8<br>
+            <input type="radio" name="pg12" value="D"> D. 9<br>
+        </div>
+        <!-- Soal 13 -->
+        <div class="soal-item">
+            <p><strong>13.</strong> Harga 3 buku adalah Rp 15.000. Jika harga satu buku adalah x rupiah, maka persamaannya adalah ...</p>
+            <input type="radio" name="pg13" value="A" required> A. 3x = 15000<br>
+            <input type="radio" name="pg13" value="B"> B. x/3 = 15000<br>
+            <input type="radio" name="pg13" value="C"> C. 15000x = 3<br>
+            <input type="radio" name="pg13" value="D"> D. x + 3 = 15000<br>
+        </div>
+        <!-- Soal 14 -->
+        <div class="soal-item">
+            <p><strong>14.</strong> Diketahui 2(x - 5) = 14. Nilai x adalah ...</p>
+            <input type="radio" name="pg14" value="A" required> A. 12<br>
+            <input type="radio" name="pg14" value="B"> B. 11<br>
+            <input type="radio" name="pg14" value="C"> C. 10<br>
+            <input type="radio" name="pg14" value="D"> D. 9<br>
+        </div>
+        <!-- Soal 15 -->
+        <div class="soal-item">
+            <p><strong>15.</strong> Jika x/4 = 6, maka nilai x adalah ...</p>
+            <input type="radio" name="pg15" value="A" required> A. 24<br>
+            <input type="radio" name="pg15" value="B"> B. 10<br>
+            <input type="radio" name="pg15" value="C"> C. 2<br>
+            <input type="radio" name="pg15" value="D"> D. 1.5<br>
+        </div>
+        <!-- Soal 16 -->
+        <div class="soal-item">
+            <p><strong>16.</strong> Penyelesaian dari 5x + 2 = 3x + 10 adalah ...</p>
+            <input type="radio" name="pg16" value="A" required> A. x = 4<br>
+            <input type="radio" name="pg16" value="B"> B. x = 5<br>
+            <input type="radio" name="pg16" value="C"> C. x = 6<br>
+            <input type="radio" name="pg16" value="D"> D. x = 7<br>
+        </div>
+        <!-- Soal 17 -->
+        <div class="soal-item">
+            <p><strong>17.</strong> Jika 4(x + 2) = 28, maka nilai x adalah ...</p>
+            <input type="radio" name="pg17" value="A" required> A. 5<br>
+            <input type="radio" name="pg17" value="B"> B. 6<br>
+            <input type="radio" name="pg17" value="C"> C. 7<br>
+            <input type="radio" name="pg17" value="D"> D. 8<br>
+        </div>
+        <!-- Soal 18 -->
+        <div class="soal-item">
+            <p><strong>18.</strong> Diketahui 3x - 4 = 2x + 6. Nilai x adalah ...</p>
+            <input type="radio" name="pg18" value="A" required> A. 8<br>
+            <input type="radio" name="pg18" value="B"> B. 9<br>
+            <input type="radio" name="pg18" value="C"> C. 10<br>
+            <input type="radio" name="pg18" value="D"> D. 11<br>
+        </div>
+        <!-- Soal 19 -->
+        <div class="soal-item">
+            <p><strong>19.</strong> Panjang suatu persegi panjang adalah (x + 4) cm dan lebarnya (x - 2) cm. Jika kelilingnya 36 cm, maka nilai x adalah ...</p>
+            <input type="radio" name="pg19" value="A" required> A. 8<br>
+            <input type="radio" name="pg19" value="B"> B. 9<br>
+            <input type="radio" name="pg19" value="C"> C. 10<br>
+            <input type="radio" name="pg19" value="D"> D. 11<br>
+        </div>
+        <!-- Soal 20 -->
+        <div class="soal-item">
+            <p><strong>20.</strong> Jika 7x - 12 = 5x + 8, maka nilai x adalah ...</p>
+            <input type="radio" name="pg20" value="A" required> A. 8<br>
+            <input type="radio" name="pg20" value="B"> B. 9<br>
+            <input type="radio" name="pg20" value="C"> C. 10<br>
+            <input type="radio" name="pg20" value="D"> D. 11<br>
+        </div>
+
+        <h2>Soal Uraian (5 soal)</h2>
+        <div class="soal-item uraian">
+            <p><strong>21.</strong> Jelaskan apa yang dimaksud dengan Persamaan Linear Satu Variabel!</p>
+            <textarea name="uraian1"></textarea>
+        </div>
+        <div class="soal-item uraian">
+            <p><strong>22.</strong> Tentukan nilai x dari persamaan: 2x + 8 = 20</p>
+            <textarea name="uraian2"></textarea>
+        </div>
+        <div class="soal-item uraian">
+            <p><strong>23.</strong> Andi membeli 5 buah buku dengan total harga Rp 25.000. Jika harga satu buku adalah x rupiah, susunlah persamaan linear satu variabel yang sesuai dan tentukan nilai x.</p>
+            <textarea name="uraian3"></textarea>
+        </div>
+        <div class="soal-item uraian">
+            <p><strong>24.</strong> Selesaikan persamaan berikut: 3(x - 2) = 21</p>
+            <textarea name="uraian4"></textarea>
+        </div>
+        <div class="soal-item uraian">
+            <p><strong>25.</strong> Panjang suatu persegi panjang adalah 3 cm lebih dari lebarnya. Jika keliling persegi panjang tersebut adalah 26 cm, tentukan panjang dan lebar persegi panjang tersebut.</p>
+            <textarea name="uraian5"></textarea>
+        </div>
+
+        <input type="hidden" id="score" name="score" value="0">
+        <input type="hidden" id="totalScore" name="totalScore" value="0">
+        <input type="submit" value="Kirim Jawaban" class="submit-btn" id="submitBtn">
+    </form>
+
+    <div id="result" class="result" style="display: none;">
+        <h3>Skor Anda:</h3>
+        <p id="scoreDisplay"></p>
+    </div>
+</div>
+
+<script>
+    function kirimNilai(e) {
+        e.preventDefault();
+
+        // Disable button to prevent double submission
+        document.getElementById("submitBtn").disabled = true;
+
+        // Get form data
+        const formData = new FormData(document.getElementById("assesmenForm"));
+        const pgAnswers = {
+            pg1: 'A', pg2: 'A', pg3: 'B', pg4: 'A', pg5: 'A',
+            pg6: 'A', pg7: 'A', pg8: 'A', pg9: 'B', pg10: 'D',
+            pg11: 'A', pg12: 'A', pg13: 'A', pg14: 'A', pg15: 'A',
+            pg16: 'A', pg17: 'A', pg18: 'C', pg19: 'A', pg20: 'C'
+        };
+
+        let pgScore = 0;
+        for (let i = 1; i <= 20; i++) {
+            const userAns = formData.get(`pg${i}`);
+            const correctAns = pgAnswers[`pg${i}`];
+            if (userAns === correctAns) {
+                pgScore += 2; // 2 point per correct PG answer
+            }
+        }
+
+        // Uraian score is manual input (0-10 each), for demo purposes we assume 5 each
+        let uraianScore = 0;
+        for (let i = 1; i <= 5; i++) {
+            const uraianAns = formData.get(`uraian${i}`);
+            if (uraianAns && uraianAns.trim() !== "") {
+                uraianScore += 5; // Assume 5 points for non-empty answer
+            }
+        }
+
+        const totalScore = pgScore + uraianScore;
+
+        // Update hidden score fields
+        document.getElementById("score").value = pgScore;
+        document.getElementById("totalScore").value = totalScore;
+
+        // Show score
+        document.getElementById("scoreDisplay").innerText = `${totalScore}/50`;
+        document.getElementById("result").style.display = "block";
+
+        // Submit the form to Google Sheets
+        const xhr = new XMLHttpRequest();
+        xhr.open("POST", document.getElementById("assesmenForm").action);
+        xhr.onload = function() {
+            if (xhr.status === 200) {
+                console.log("Data berhasil dikirim ke Google Sheets");
+            } else {
+                console.error("Gagal mengirim data ke Google Sheets");
+            }
+        };
+        xhr.send(new FormData(document.getElementById("assesmenForm")));
+
+        return false; // Prevent default form submission
+    }
+</script>
+
+</body>
+</html>
